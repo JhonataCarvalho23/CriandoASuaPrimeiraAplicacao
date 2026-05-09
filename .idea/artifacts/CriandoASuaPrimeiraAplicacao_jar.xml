@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CriandoASuaPrimeiraAplicacao:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CriandoASuaPrimeiraAplicacao_jar</output-path>
+    <root id="archive" name="CriandoASuaPrimeiraAplicacao.jar">
+      <element id="module-output" name="CriandoASuaPrimeiraAplicacao" />
+    </root>
+  </artifact>
+</component>
